@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DDD",
+    "DSD",
+    " S "
+  ],
+  "key": {
+    "D": { "item": "minecraft:iron_block" },
+    "S": { "item": "minecraft:stick" }
+  },
+  "result": {
+    "item": "megahammers:hammer_3x3",
+    "nbt": {
+      "Unbreakable" : 1
+    }
+  }
+}

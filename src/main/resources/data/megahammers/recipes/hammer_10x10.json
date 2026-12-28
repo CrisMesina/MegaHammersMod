@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "NDN",
+    "DHD",
+    " S "
+  ],
+  "key": {
+    "N": { "item": "minecraft:netherite_ingot"},
+    "D": {"item":  "minecraft:diamond"},
+    "H": { "item": "megahammers:hammer_5x5" },
+    "S": { "item": "minecraft:stick" }
+  },
+  "result": {
+    "item": "megahammers:hammer_10x10",
+    "nbt": { "Unbreakable" : 1 }
+  }
+}
